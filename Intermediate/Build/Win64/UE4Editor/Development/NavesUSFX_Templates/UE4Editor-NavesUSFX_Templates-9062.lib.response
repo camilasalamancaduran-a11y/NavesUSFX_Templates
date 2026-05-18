@@ -1,0 +1,23 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-NavesUSFX_Templates-9062.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\NavesUSFX_TemplatesEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\Bloque.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\GeneradorCamino.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_Templates.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesGameMode.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesPawn.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesProjectile.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\Bloque.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\GeneradorCamino.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_Templates.init.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesGameMode.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesPawn.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\NavesUSFX_TemplatesProjectile.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\Default.rc2.res"
+/OUT:"D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\UE4Editor-NavesUSFX_Templates-9062.lib"

@@ -1,0 +1,7 @@
+D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\Definitions.NavesUSFX_Templates.h
+D:\Documents\Unreal Projects\NavesUSFX_Templates\Source\NavesUSFX_Templates\NavesUSFX_TemplatesProjectile.h
+D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX_Templates\NavesUSFX_TemplatesProjectile.generated.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/ProjectileMovementComponent.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/MovementComponent.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\MovementComponent.generated.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ProjectileMovementComponent.generated.h

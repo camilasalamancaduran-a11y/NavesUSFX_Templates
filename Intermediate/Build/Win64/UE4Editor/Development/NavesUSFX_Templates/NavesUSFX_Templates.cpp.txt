@@ -1,0 +1,2 @@
+D:\Documents\Unreal Projects\NavesUSFX_Templates\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Templates\Definitions.NavesUSFX_Templates.h
+D:\Documents\Unreal Projects\NavesUSFX_Templates\Source\NavesUSFX_Templates\NavesUSFX_Templates.h
